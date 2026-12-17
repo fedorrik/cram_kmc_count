@@ -1,0 +1,5 @@
+version: 1.2
+workflows:
+  - name: cram_kmc_count_wf
+    subclass: WDL
+    primaryDescriptorPath: /cram_kmc_count.wdl
