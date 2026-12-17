@@ -3,3 +3,7 @@ workflows:
   - name: cram_kmc_count_wf
     subclass: WDL
     primaryDescriptorPath: /cram_kmc_count.wdl
+
+  - name: cram_kmc_count_split_wf
+    subclass: WDL
+    primaryDescriptorPath: /cram_kmc_count_split.wdl
