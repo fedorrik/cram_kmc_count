@@ -25,7 +25,7 @@ task cram_kmc_count {
         Int max_count = 10000000
         Int thread_count = 12
         Int mem_size_gb = 36
-        Int addl_disk = 384
+        Int addl_disk = 210
         Int preempts = 2
     }
 
